@@ -249,10 +249,10 @@ Completar con evidencia real:
 | Evidencia | Referencia |
 |---|---|
 | Commit final probado | [COMPLETAR] |
-| Resultado final de los 26 casos | [COMPLETAR] |
-| Build Jenkins con etapa Selenium | [COMPLETAR] |
-| Ejecución automática por webhook | [COMPLETAR] |
-| Notificación Slack SUCCESS/FAILURE | [COMPLETAR] |
+| Resultado final de los 26 casos | [Captura de ejecución local: 26 aprobados](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/tests_selenium.png) |
+| Build Jenkins con etapa Selenium | [Captura de Jenkins: API y Playwright; no demuestra Selenium](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/jenkins.png). Pendiente evidencia de Selenium en Jenkins. |
+| Ejecución automática por webhook | [Captura de configuración del webhook](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/webhook.png). Pendiente evidencia de entrega y ejecución automática. |
+| Notificación Slack SUCCESS/FAILURE | [Captura de notificaciones de éxito y fallo](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/slack.png) |
 | Captura y reporte de un fallo | [COMPLETAR] |
 | Video autoexplicativo | [COMPLETAR] |
 
@@ -268,9 +268,3 @@ Completar con evidencia real:
 | Búsqueda no encontraba elementos | Selectores no coincidentes con el HTML real | Corregir selectores del campo y la lista |
 | HU06 comprobaba una lista vacía | El encabezado también existía en el formulario anterior | Esperar explícitamente los dos checkpoints; pendiente de revalidación |
 | Jenkins no encontraba Python | Se inició el contenedor antiguo | Arrancar la imagen preparada `crowdstarter-jenkins:e2` |
-
-## 10. Conclusión
-
-La entrega amplía la automatización de CrowdStarter mediante una suite Selenium que cubre autenticación, validaciones, navegación protegida, campañas, búsqueda y permisos.
-
-La configuración compartida permite ejecutar las pruebas de manera consistente y conservar información útil ante fallos. El cierre requiere validar la suite final y comprobar su ejecución dentro de Jenkins, junto con los reportes y las notificaciones correspondientes.
