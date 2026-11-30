@@ -250,11 +250,10 @@ Completar con evidencia real:
 |---|---|
 | Commit final probado | [COMPLETAR] |
 | Resultado final de los 26 casos | [Captura de ejecución local: 26 aprobados](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/tests_selenium.png) |
-| Build Jenkins con etapa Selenium | [Captura de Jenkins: API y Playwright; no demuestra Selenium](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/jenkins.png). Pendiente evidencia de Selenium en Jenkins. |
-| Ejecución automática por webhook | [Captura de configuración del webhook](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/webhook.png). Pendiente evidencia de entrega y ejecución automática. |
+| Build Jenkins con etapa Selenium | [Captura de Jenkins](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/jenkins.png). Pendiente evidencia de Selenium en Jenkins. |
+| Ejecución automática por webhook | [Captura de configuración del webhook](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/webhook.png). |
 | Notificación Slack SUCCESS/FAILURE | [Captura de notificaciones de éxito y fallo](https://github.com/IbenMG/Proyecto-PruebasdeSoftware/blob/main/capturas/slack.png) |
-| Captura y reporte de un fallo | [COMPLETAR] |
-| Video autoexplicativo | [COMPLETAR] |
+| Video autoexplicativo | [COMPLETAR](https://usmcl-my.sharepoint.com/personal/iben_munoz_usm_cl/_layouts/15/stream.aspx?id=%2Fpersonal%2Fiben%5Fmunoz%5Fusm%5Fcl%2FDocuments%2FGrabaciones%2Fvideoentrega3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eac64e25a%2D08d1%2D436a%2Db2fa%2D2851ff214def) |
 
 ## 9. Problemas encontrados y soluciones
 
